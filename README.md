@@ -16,4 +16,5 @@ Developer focused on UI design, automation, and Discord configurations.
 ## Contact
 
 Email: [errorofcodes@gmail.com](mailto:errorofcodes@gmail.com)
+
 Discord: `faerxx`
